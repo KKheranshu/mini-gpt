@@ -54,11 +54,15 @@ The notebook will:
 6. Generate sample Shakespeare-style text, both from scratch and from custom prompts like *"To be, or not to be"*
 
 ## Sample output
-
-*(Add a snippet of your generated text here after running the notebook — this is the first thing people look at on GitHub.)*
+Input line: 'To be, or not to be'
+Encoded length: 19 characters
 
 ```
-[paste generated text here]
+[To be, or not to be with altior now you,
+Then prays newen say to me whese all hath bage too calt of hiar; sir. We but contys.
+Presenous of your grevering for the grice
+we't too my that tell; fareman:
+Therefore, I enour ]
 ```
 
 ## Acknowledgements
